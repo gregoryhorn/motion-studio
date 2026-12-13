@@ -45,10 +45,10 @@ bytecode/binaries and truthful requires_hermes. Do not claim compatibility or
 host/UI acceptance from validation alone. Real-host qualification is separate;
 maintenance never installs/enables the production plugin or automates its UI.
 
-Foresight promotion is HELD until complete, working and tested on BOTH native
-Windows and Linux, including required host/UI acceptance and owner completion
-signoff. Only an immutable release asset URL plus SHA256 is a distributable pin.
-The private local wheel and historical component tests do not satisfy this.
+Pin Foresight only after the same complete candidate works on both native
+Windows and Linux, as demonstrated by the required host/UI tests. Use an
+immutable release asset URL plus SHA256. A private local wheel or historical
+component tests do not meet these requirements.
 
 ## Publish and read back
 

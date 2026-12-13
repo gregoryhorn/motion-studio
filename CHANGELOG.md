@@ -12,6 +12,8 @@ or catalog approval. Public main and the catalog-reviewed pin are distinct.
 
 ### Changed
 - Clarify the catalog pin versus public-main features and scanner behavior.
+- Tie the Foresight pin decision to native Windows and Linux host/UI results
+  for the same release candidate.
 
 ## [0.2.0] - 2026-11-13
 
