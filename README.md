@@ -13,7 +13,8 @@ This README describes public `main` (0.2.0), not the catalog-reviewed release.
 As of 2026-11-14, `hermes plugins install motion-studio` installs catalog version
 0.1.0 at commit `712ad80949709c97af7c4eca966ca8682c45a0fb`. That reviewed pin
 has the Creation and Production tools; the Director/tool-card additions below
-and `motion_studio_tools` are public-main additions, not catalog-delivered claims.
+and `motion_studio_tools` are public-main additions. The catalog pin does not
+include the Crystal Ball integration or install Crystal Ball as a dependency.
 No catalog update or completed current-candidate host qualification is announced
 here. A local Foresight wheel in the private development source is not a
 released dependency or part of this catalog pin.
@@ -38,12 +39,12 @@ These are goals, not shipped features or dates.
 - **Image, voice and video** use Hermes' own `image_gen`, `tts` and `video_gen` tools. Enable the ones you want and configure their provider in Hermes. Paid or unknown-cost methods ask before running.
 - **Sound effects generation is unavailable outside the author's existing Stable Audio setup.** Its wrapper, Python runtime and `audio.py` script are pinned to that installation's paths and SHA256 digests; this release cannot configure another user's producer. Imported sound effects can still be reviewed and exported. This package doesn't ship models or install engines.
 - **FFmpeg / ffprobe** on `PATH`, used to check imported and generated media.
-- **Crystal Ball 1.2** (installed automatically as a pinned dependency). Optional Hear/See engines are offered separately; without them those checks show *Not checked*.
+- **Crystal Ball 1.2 is a pinned dependency of public main only.** Optional Hear/See engines are offered separately; without them those checks show *Not checked*.
 - Historical Linux/Windows test evidence does not qualify every current-main
   candidate or host/UI flow. Current-candidate native host qualification remains
   open; macOS has not been tested.
 
-## Install
+## Install the catalog version
 
 ```
 hermes plugins install motion-studio
@@ -64,7 +65,7 @@ The plugin registers three agent tools, `motion_studio_creation`, `motion_studio
 - **Storage:** projects and takes are stored in the profile's plugin data directory. Generation stays off until a chat is connected.
 - **No telemetry.**
 
-Hermes' install-time security scan rates this package *caution*: it runs media tools on file descriptors and includes subprocess and setup helpers. Catalog installs at the exact reviewed pin accept reviewed caution findings without a confirmation prompt; dangerous findings still block. A bare repository-URL install is not the same trust path and can require scanner confirmation.
+Hermes' install-time security scan rated the catalog-reviewed 0.1.0 package *caution*: it runs media tools on file descriptors and includes subprocess and setup helpers. Catalog installs at that exact reviewed pin accept the caution rating without a confirmation prompt; dangerous findings still block. A bare repository-URL install is not the same trust path and can require scanner confirmation.
 
 ## Known limits
 
@@ -74,7 +75,7 @@ Hermes' install-time security scan rates this package *caution*: it runs media t
 
 ## Development
 
-Run `python3 -m unittest discover -s tests` to run the Python tests. For the Node and browser suites, see `tests/README.md`. Some historical regression tests skip when their baseline archives aren't present.
+Run `python3 -m unittest discover -s tests` to run the Python tests. For the Node and browser suites, see [`tests/README.md`](tests/README.md). Some historical regression tests skip when their baseline archives aren't present. Public main does not currently have a GitHub Actions test workflow; historical runs do not verify the current commit.
 
 ## License
 

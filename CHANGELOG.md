@@ -15,6 +15,10 @@ or catalog approval. Public main and the catalog-reviewed pin are distinct.
 - Tie the Foresight pin decision to native Windows and Linux host/UI results
   for the same release candidate.
 
+### Fixed
+- Clarify that the catalog install does not include Crystal Ball, and that
+  public main currently has no GitHub Actions test workflow.
+
 ## [0.2.0] - 2026-11-13
 
 ### Added
