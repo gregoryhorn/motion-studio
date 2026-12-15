@@ -24,9 +24,10 @@ environment or install/enable the production plugin during maintenance.
 
 The documented Python suite is `python3 -m unittest discover -s tests` with
 `PYTHONDONTWRITEBYTECODE=1`. See tests/README.md for existing Hermes source,
-Node dependencies and optional fixture requirements. The public package is an
-assembled layout, not the raw private source: missing source-only test inputs
-must be reported, not silently replaced or assertions removed. Record exact
+Node dependencies and optional fixture requirements. Its historical bundle-build
+commands do not run against the assembled public layout. For a bundle-dependent
+fixture, use a correctly prepared test bundle. Report missing source-only test
+inputs rather than replacing them or removing assertions. Record exact
 candidate, interpreter/dependency versions, failures and skips. Do not treat
 historical fixture skips or component results as native host/UI qualification.
 

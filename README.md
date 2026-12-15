@@ -75,7 +75,18 @@ Hermes' install-time security scan rated the catalog-reviewed 0.1.0 package *cau
 
 ## Development
 
-Run `python3 -m unittest discover -s tests` to run the Python tests. For the Node and browser suites, see [`tests/README.md`](tests/README.md). Some historical regression tests skip when their baseline archives aren't present. Public main does not currently have a GitHub Actions test workflow; historical runs do not verify the current commit.
+Run `PYTHONDONTWRITEBYTECODE=1 python3 -m unittest discover -s tests` in a
+dedicated development environment to start Python test discovery. Some
+historical tests skip when their baseline archives aren't present. Public main
+does not currently have a GitHub Actions test workflow or a verified full
+public-layout test run. Historical runs do not verify the current commit.
+
+The bundle-build examples in [`tests/README.md`](tests/README.md) are for the
+raw-source layout, not this assembled checkout. This tree ships
+`desktop/plugin.js` and `desktop/source/`; it lacks the builder inputs in
+`native-package/` and `studio/native/frontend/`. A Node or browser fixture
+that needs a built bundle requires a separately prepared test bundle. See
+[`RELEASING.md`](RELEASING.md) for the assembly boundary.
 
 ## License
 

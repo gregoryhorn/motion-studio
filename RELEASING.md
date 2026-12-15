@@ -15,8 +15,11 @@ histories and layouts. Do not merge those histories or copy the private tree
 wholesale. The established assembly rewrites imports and moves frontend sources
 to desktop/source. Before any source refresh, obtain the current assembly
 command and a reviewed source-to-package receipt from app-developer; if these
-are missing, STOP source promotion. Historical temporary-clone/replacement
-recipes do not override the current main-only rule.
+are missing, STOP source promotion. The historical `tools.build_native_package`
+examples in tests/README.md require the raw `native-package/` and
+`studio/native/frontend/` inputs, which public main does not ship. They are not
+a way to rebuild the already-assembled public checkout. Historical temporary-
+clone/replacement recipes do not override the current main-only rule.
 
 Preserve publication exclusions: var/, scratch/, graft/, HANDOFF*, evidence/
 and tools/check_live_production_backend.py. Also exclude credentials, private

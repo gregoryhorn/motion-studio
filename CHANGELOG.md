@@ -16,6 +16,8 @@ or catalog approval. Public main and the catalog-reviewed pin are distinct.
   for the same release candidate.
 
 ### Fixed
+- Distinguish the public test-discovery command from the historical raw-source
+  bundle-build examples, which do not build from public main.
 - Clarify that the catalog install does not include Crystal Ball, and that
   public main currently has no GitHub Actions test workflow.
 
